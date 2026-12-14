@@ -1,0 +1,12 @@
+# Solo para pruebas
+<Location "/privado">
+    AuthType Basic
+    AuthName "Acceso LDAP"
+    AuthBasicProvider ldap
+    AuthLDAPURL "ldap://192.168.57.8:389/ou=Usuarios,dc=luis,dc=test?uid?sub?(objectClass=inetOrgPerson)"
+    AuthLDAPBindDN "cn=ldap-reader,dc=luis,dc=test"
+    AuthLDAPBindPassword "__LDAP_READER_PW__"
+    AuthLDAPGroupAttribute memberUid
+    AuthLDAPGroupAttributeIsDN off
+    Require ldap-group cn=webusers,ou=Grupos,dc=luis,dc=test
+</Location>
