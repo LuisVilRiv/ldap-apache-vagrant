@@ -1,0 +1,27 @@
+dn: uid=jdoe,ou=Usuarios,dc=luis,dc=test
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: John Doe
+sn: Doe
+uid: jdoe
+uidNumber: 1001
+gidNumber: 2000
+homeDirectory: /home/jdoe
+loginShell: /bin/bash
+mail: jdoe@luis.test
+userPassword: {SSHA}5+j5fei+ROwHV9DjpaGScesJT2cJ7Twn
+
+dn: uid=mgarcia,ou=Usuarios,dc=luis,dc=test
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: Maria Garcia
+sn: Garcia
+uid: mgarcia
+uidNumber: 1002
+gidNumber: 2001
+homeDirectory: /home/mgarcia
+loginShell: /bin/bash
+mail: mgarcia@luis.test
+userPassword: {SSHA}pM0HKD6b3MKPZwrcrGGQprRAnkWekTEd
