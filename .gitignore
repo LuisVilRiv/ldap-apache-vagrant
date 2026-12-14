@@ -1,3 +1,4 @@
 .vagrant/
 .secrets.env
+.ssh-config
 logs/
